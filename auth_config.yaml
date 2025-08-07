@@ -1,0 +1,11 @@
+credentials:
+  usernames:
+    sandana:
+      email: sandana@example.com
+      name: Megantara Sandana
+      password: "$2b$12$8sgRh3ukC9Ev1W8Yr88iWe0eRUJWS6UldIszF8qWy8EVvx29J/Y9W"  # rahasia123
+
+cookie:
+  name: kpp_cookie
+  key: secret_kpp_key
+  expiry_days: 1
